@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Influencer Search - Premium</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Icons -->
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Round" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="background-globes">
+        <div class="globe globe-1"></div>
+        <div class="globe globe-2"></div>
+        <div class="globe globe-3"></div>
+    </div>
+
+    <div class="container">
+        <header class="header">
+            <h1 class="logo">Influencer<span class="highlight">Search</span></h1>
+            <p class="subtitle">Discover the perfect partners based on data-driven insights.</p>
+        </header>
+
+        <section class="search-section">
+            <div class="search-bar">
+                <span class="material-icons-round search-icon">search</span>
+                <input type="text" id="keyword" placeholder="Search by ID, Category, or Tags..." autocomplete="off">
+            </div>
+            <div class="filters">
+                <div class="filter-group">
+                    <label for="minFollowers">Min Followers</label>
+                    <div class="input-wrapper">
+                        <span class="material-icons-round">people</span>
+                        <input type="number" id="minFollowers" placeholder="0">
+                    </div>
+                </div>
+                <button id="searchBtn" class="search-btn">
+                    <span class="material-icons-round">search</span> Search
+                </button>
+            </div>
+        </section>
+
+        <section class="results-section">
+            <div class="results-header">
+                <h2 id="resultsCount">Results <span class="count">0</span></h2>
+                <div class="sort-options" style="display:none;"> <!-- Future feature -->
+                    <span class="material-icons-round">sort</span> Sort by
+                </div>
+            </div>
+            <div id="resultsGrid" class="results-grid">
+                <!-- Cards will be injected here -->
+                <div class="empty-state">
+                    <span class="material-icons-round">manage_search</span>
+                    <p>Enter keywords to start searching.</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
